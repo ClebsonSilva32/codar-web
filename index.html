@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
+  <title>Codarweb</title>
+  <link rel="stylesheet" href="css/style.css">
+=======
+  <title>Menu Responsivo</title>
+  <link rel="stylesheet" href="style.css">
+>>>>>>> 064e4d077b92ddb53b789a89e062ffdf35b420f4
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="container-menu">
+    <!-- Logo -->
+    <div class="logo">MeuSite</div>
+
+    <!-- Botão do menu (aparece no celular) -->
+    <div class="menu-toggle" id="menu-toggle">
+      &#9776; <!-- Ícone hambúrguer -->
+    </div>
+
+    <!-- Menu de navegação -->
+    <nav class="nav-menu" id="nav-menu">
+      <ul class="menu">
+        <li><a href="#">Início</a></li>
+        <li><a href="#front-end">Front-End</a></li>
+        <li><a href="#back-end">Back-End</a></li>
+        <li><a href="#fullstack">FullStack</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <!--Conteúdo Principal do Site-->
+    <main>
+
+      <!-- Seção Início -->
+<section class="inicio" id="inicio">
+  <div class="inicio-content">
+    <h1 class="titulo">Codar Web</h1>
+    <h2 class="subtitulo">Dicas de Programação</h2>
+    <p class="descricao">
+      Guia básico de desenvolvimento web: <strong>HTML5</strong>, 
+      <strong>CSS3</strong>, <strong>JavaScript</strong> e <strong>PHP</strong>.
+    </p>
+    <a href="#sobre" class="btn">Saiba Quem Somos - Clique Aqui!</a>
+  </div>
+
+  <div class="inicio-imagem">
+    <img src="./img/CODARWEB.png" alt="Logo Codar Web" class="img-inicio">
+  </div>
+</section>
+
+<!-- Seção Sobre -->
+<section class="sobre" id="sobre">
+  <div class="container-sobre">
+    <div class="texto-sobre">
+      <h2>Sobre o Codar Web</h2>
+      <p>
+        O <strong>Codar Web</strong> nasceu para ajudar iniciantes a entrarem no mundo do 
+        desenvolvimento de forma simples, prática e divertida.  
+        Aqui você encontra dicas, exemplos e tutoriais passo a passo para dominar as linguagens mais usadas na web.
+      </p>
+      <p>
+        Nosso objetivo é mostrar que programar pode ser acessível para todos.  
+        Cada conteúdo é feito com foco na prática, para que você evolua de verdade.
+      </p>
+    </div>
+
+    <div class="imagem-sobre">
+      <img src="./img/logo_sobre.png" alt="logo_sobre" />
+    </div>
+  </div>
+</section>
+
+<!-- Seção Front-End -->
+<section class="front-end" id="front-end">
+  
+  <article class="caixa-front-end">
+    <h2>Saiba o que é FRONT-END e quais tecnologias começar a estudar</h2>
+    <p class="titulo-front">
+      Front-End é a parte visual de um site, tudo aquilo que o usuário enxerga:
+      <em class="exemplos">Botões, Imagens, Textos, Animações.</em><br><br>
+      Para começar, você precisa conhecer as linguagens adequadas para o início dos seus estudos.
+    </p>
+  </article>
+  
+  <h4>Linguagens Exemplos</h4>
+
+  <article class="html5">
+    <h5>HTML5</h5>
+    <p>HTML5 é uma linguagem de marcação, não de programação. Ela é a estrutura dos sites web.</p> 
+  </article>
+
+  <article class="css3">
+    <h5>CSS3</h5>
+    <p class="sub-titulo-css3">
+      CSS3 é uma linguagem de estilos, responsável pelo visual dos sites. Deixa as páginas mais bonitas, com cores, animações e formatos personalizados.
+    </p>
+  </article>
+
+  <article class="javascript">
+    <h5>JavaScript</h5>
+    <p class="sub-titulo-javascript">
+      JavaScript é uma linguagem de programação que dá vida aos sites, tornando-os interativos e inteligentes.
+    </p>
+  </article>
+  
+  <h6><span>Observação:</span> Essas 3 linguagens são o começo do desenvolvimento web Front-End.</h6>
+
+</section>
+
+<!-- Seção Back-End -->
+<section class="back-end" id="back-end">
+  <h2 class="info-titulo">Linguagens Back-End</h2>
+  <p class="descricao">
+    As linguagens de Back-End são responsáveis pelo funcionamento interno dos sites e sistemas, processando dados e interagindo com bancos de dados no servidor.
+  </p>
+
+  <div class="cards-container">
+    <!-- PHP -->
+    <div class="card">
+      <h3>PHP</h3>
+      <p>Usado para desenvolvimento web dinâmico e integração com bancos de dados. Muito popular em sistemas como WordPress e plataformas de ensino.</p>
+      <code>&lt;?php echo "Olá, Mundo!"; ?&gt;</code>
+    </div>
+
+    <!-- Node.js -->
+    <div class="card">
+      <h3>Node.js</h3>
+      <p>Permite usar JavaScript no servidor. Ideal para aplicações rápidas e escaláveis, como APIs e chats em tempo real.</p>
+      <code>console.log("Olá, Mundo!");</code>
+    </div>
+
+    <!-- Python -->
+    <div class="card">
+      <h3>Python</h3>
+      <p>Simples e poderosa, usada em desenvolvimento web, automação, inteligência artificial e ciência de dados.</p>
+      <code>print("Olá, Mundo!")</code>
+    </div>
+
+    <!-- Java -->
+    <div class="card">
+      <h3>Java</h3>
+      <p>Usada em grandes sistemas corporativos, aplicativos Android e back-ends robustos com frameworks como Spring.</p>
+      <code>System.out.println("Olá, Mundo!");</code>
+    </div>
+
+    <!-- Ruby -->
+    <div class="card">
+      <h3>Ruby</h3>
+      <p>Conhecida pela facilidade de uso e framework Ruby on Rails, que agiliza o desenvolvimento de aplicações web.</p>
+      <code>puts "Olá, Mundo!"</code>
+    </div>
+  </div>
+</section>
+
+<!-- Seção FullStack -->
+<section id="fullstack" class="fullstack_info">
+  <h2 class="fullstack-subtitulo">O que é FullStack?</h2>
+
+  <p class="descricao-fullstack">
+    Ser Full Stack é como ser um “mago completo” da programação web — alguém que domina tanto o frontend (a parte que o usuário vê e interage) quanto o backend (a parte que faz tudo funcionar por trás dos panos).
+  </p>
+
+  <article class="card">
+    <h3>Explicação</h3>
+
+    <ol>
+      <li>
+        <strong>Front-End:</strong>
+        <ul>
+          <li>É tudo que aparece na tela — os botões, cores, menus, formulários, animações. As principais linguagens são HTML, CSS e JavaScript (às vezes frameworks como React ou Vue também entram no pacote).</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Back-End:</strong>
+        <ul>
+          <li>É o “cérebro” do sistema, responsável por processar dados, gerenciar o banco e garantir que tudo funcione. Pode ser feito com PHP, Python, Java, Node.js, etc. Também envolve MySQL ou outros bancos de dados.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <p class="resumo_fullstack">
+      💡 <strong>Resumo fácil:</strong> Um desenvolvedor FullStack entende como o site pensa (back-end) e como ele se mostra para o mundo (front-end).
+    </p>
+  </article>
+</section>
+</main>
+
+
+<footer class="footer">
+  <div class="footer-content">
+    <h3 class="footer-title">Todos os Direitos Reservados - CODARWEB</h3>
+    <p class="footer-dev">Desenvolvido por <strong>Clebson Silva</strong></p>
+    <ul class="footer-social">
+      <li><a href="#" target="_blank">LinkedIn</a></li>
+      <li><a href="#" target="_blank">GitHub</a></li>
+      <li><a href="#" target="_blank">Portfólio</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+    <script>
+    // JavaScript simples para abrir/fechar o menu
+    const toggle = document.getElementById('menu-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    toggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active'); // ativa/desativa o menu
+    });
+  </script>
+
+</body>
+</html>
